@@ -1,0 +1,2906 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { siteData } from '../data/site';
+
+const pageTitle = `${siteData.name} — Real Estate Construction Company in Mangalore`;
+const pageDescription = 'Trusted construction company in Mangalore & Udupi with 13+ years of experience. Committed to quality, speed and innovation across residential, commercial, industrial, and institutional builds.';
+
+const heroSlides = [
+  {
+    image: '/images/slider1.jpg',
+    eyebrow: 'QUALITY · SPEED · INNOVATION',
+    title: 'Real Estate Construction Company <span class="text-accent">in Mangalore</span>',
+    subtitle: 'Trusted construction company in Mangalore & Udupi with 13+ years of experience. Committed to quality, speed and innovation.',
+    location: 'MANGALORE · UDUPI · COASTAL KARNATAKA'
+  },
+  {
+    image: '/images/commercial-Complex.png',
+    eyebrow: 'RESIDENTIAL · COMMERCIAL · MIXED-USE',
+    title: 'Engineering Excellence <span class="text-accent">Built to Last</span>',
+    subtitle: 'Trusted construction company in Mangalore & Udupi with 13+ years of experience. Committed to quality, speed and innovation.',
+    location: 'MANGALORE · UDUPI'
+  },
+  {
+    image: '/images/CITY-GREEN-VIEW.jpg',
+    eyebrow: 'QUALITY · SPEED · INNOVATION',
+    title: 'Precision Delivery Across <span class="text-accent">Coastal Karnataka</span>',
+    subtitle: 'Trusted construction company in Mangalore & Udupi with 13+ years of experience. Committed to quality, speed and innovation.',
+    location: 'MANGALORE · UDUPI'
+  },
+  {
+    image: '/images/slider4.jpg',
+    eyebrow: '33+ YEARS LEADERSHIP · 13+ YEARS FIRM',
+    title: 'Transforming Spaces With <span class="text-accent">Trust & Speed</span>',
+    subtitle: 'Trusted construction company in Mangalore & Udupi with 13+ years of experience. Committed to quality, speed and innovation.',
+    location: 'MANGALORE · UDUPI · COASTAL KARNATAKA'
+  }
+];
+
+const stats = [
+  { target: 7, suffix: ' lakh+', label: 'Sqft of work done' },
+  { target: 13, suffix: '+', label: 'Years of Construction' },
+  { target: 20, suffix: '+', label: 'Major projects completed' }
+];
+
+const strengths = [
+  'Total Satisfaction Guaranteed',
+  'Skilled Professionals',
+  'Exceptional Craftsmanship',
+  'Precise Testing Processes',
+  'Innovative and High-Quality Solutions',
+  'Commitment to Time',
+  'Superior Construction Practices'
+];
+
+const partnerPillars = [
+  {
+    num: '01',
+    title: 'Construction quality',
+    desc: 'We build every structure with strict quality controls and durable materials to ensure long-term strength and reliability.'
+  },
+  {
+    num: '02',
+    title: 'Speed',
+    desc: 'Streamlined planning and coordinated execution help us deliver projects efficiently and right on schedule.'
+  },
+  {
+    num: '03',
+    title: 'Manpower',
+    desc: 'Skilled engineers and experienced on-site crews work together to execute every phase with precision.'
+  }
+];
+
+const trustedPartners = [
+  { name: 'City Developers', logo: '/images/citydevelopers.jpg' },
+  { name: 'New India Constructions', logo: '/images/newindia-constructions.png' },
+  { name: 'Shree Devi Institute of Technology', logo: '/images/srideviinstutekenjar.jpg' },
+  { name: 'MITE', logo: '' },
+  { name: 'Charisma Builders', logo: '/images/charishma.png' },
+  { name: 'Prasad Netralaya', logo: '/images/Prasad-Netralaya-logo.jpg' },
+  { name: 'IB Land Group', logo: '' }
+];
+
+const servicesList = [
+  {
+    title: 'Commercial Construction',
+    desc: 'Modern multi-storey commercial complexes, retail hubs, and corporate offices engineered for high footfall and lasting value.',
+    image: '/images/commercial-Complex.png',
+    href: '/services/commercial-building-contractor-mangalore/'
+  },
+  {
+    title: 'Industrial Building Construction',
+    desc: 'Heavy-duty industrial sheds, VDF flooring, sand pad foundations, and factory facilities built for coastal climates.',
+    image: '/images/srilakshmicontructionwork.png',
+    href: '/services/industrial-building-contractor-mangalore/'
+  },
+  {
+    title: 'Institutional Building Construction',
+    desc: 'Educational campuses, healthcare centers, and public infrastructure built with regulatory compliance and durability.',
+    image: '/images/Sri-Devi-Institute-Technology.jpg',
+    href: '/services/institutional-building-construction-services-mangalore/'
+  },
+  {
+    title: 'Villa Design & Construction',
+    desc: 'End-to-end luxury residential villa architecture, structural execution, turnkey interiors, and coastal landscaping.',
+    image: '/images/Anantha-Shayana.jpg',
+    href: '/services/villa-design-construction-services-mangalore/'
+  },
+  {
+    title: 'Commercial Remodelling',
+    desc: 'Structural upgrades, facade modernization, and functional interior transformations for active commercial properties.',
+    image: '/images/Ashoka-Excellency-Mangalore.jpg',
+    href: '/services/commercial-remodelling-contractors-mangalore/'
+  },
+  {
+    title: 'Steel Structural Fabrication',
+    desc: 'Precision-engineered clear-span steel trusses, warehouse roofing systems, and custom heavy fabrication.',
+    image: '/images/Expose-Concrete-work.png',
+    href: '/services/steel-structural-fabrication-mangalore/'
+  }
+];
+
+const portfolioHighlights = [
+  {
+    id: 'sri-devi-institute',
+    category: 'INSTITUTIONAL',
+    title: 'Sri Devi Institute of Technology',
+    scope: 'Multi-storey engineering campus blocks, specialized laboratory wings, and auditorium infrastructure delivered with strict QA/QC.',
+    location: 'Kenjar, Mangalore',
+    image: '/images/Sri-Devi-Institute-Technology.jpg'
+  },
+  {
+    id: 'commercial-complex',
+    category: 'COMMERCIAL',
+    title: 'Commercial Complex',
+    scope: 'Multi-level commercial and retail development engineered with contemporary glazing, heavy structural slabs, and efficient MEP routing.',
+    location: 'Mangalore',
+    image: '/images/commercial-Complex.png'
+  },
+  {
+    id: 'city-gate-green-view',
+    category: 'RESIDENTIAL',
+    title: 'City Gate Green View',
+    scope: 'Turnkey multi-unit residential apartment development designed for coastal weather resilience and spacious urban living.',
+    location: 'Udupi',
+    image: '/images/CITY-GREEN-VIEW.jpg'
+  },
+  {
+    id: 'don-bosco-church',
+    category: 'RELIGIOUS',
+    title: 'Don Bosco Church',
+    scope: 'Monumental place of worship crafted with wide-span RCC roof geometry, architectural concrete work, and acoustic interiors.',
+    location: 'Sirsi',
+    image: '/images/Don-Bosco-Chruch-Sirsi.jpg'
+  }
+];
+
+const specializations = [
+  {
+    title: 'Residential & Luxury',
+    items: ['Residential house construction', 'Villa design & construction']
+  },
+  {
+    title: 'Commercial & Institutional',
+    items: ['Commercial building construction', 'Institutional building construction', 'Commercial remodelling']
+  },
+  {
+    title: 'Industrial & Structural',
+    items: ['Industrial building construction', 'Steel structural fabrication']
+  }
+];
+
+const recognitionStandards = [
+  'Quality Management',
+  'Safety Standards',
+  'Environmental Compliance',
+  'Excellence in Engineering'
+];
+
+const teamPillars = [
+  {
+    num: '01',
+    title: 'Qualified Engineering Leadership',
+    desc: 'Experienced civil engineers and technical supervisors oversee structural execution, drawings, and site standards from start to finish.'
+  },
+  {
+    num: '02',
+    title: 'Skilled Trade & Site Crews',
+    desc: 'Dedicated masons, bar benders, carpenters, fabricators, and finishing teams bring hands-on expertise to complex civil and structural work.'
+  },
+  {
+    num: '03',
+    title: 'Strict Safety & Quality Discipline',
+    desc: 'Every crew follows clear site safety practices and quality checks to reduce rework, prevent delays, and protect everyone on the job site.'
+  },
+  {
+    num: '04',
+    title: 'Coordinated Project Execution',
+    desc: 'Clear communication between site engineers, planners, and project leads keeps daily work organized and aligned with your timeline.'
+  }
+];
+
+const tradeChips = [
+  { label: 'Commercial', href: '/services/commercial-building-contractor-mangalore/' },
+  { label: 'Industrial', href: '/services/industrial-building-contractor-mangalore/' },
+  { label: 'Institutional', href: '/services/institutional-building-construction-services-mangalore/' },
+  { label: 'Villa', href: '/services/villa-design-construction-services-mangalore/' },
+  { label: 'Remodelling', href: '/services/commercial-remodelling-contractors-mangalore/' },
+  { label: 'Steel', href: '/services/steel-structural-fabrication-mangalore/' }
+];
+
+// Fetch live WordPress blog posts with graceful fallback
+interface ArticleCard {
+  category: string;
+  title: string;
+  href: string;
+  image: string;
+}
+
+const fallbackArticles: ArticleCard[] = [
+  {
+    category: 'BUDGETING',
+    title: '7 Ways to Optimize Your Commercial Building Budget Without Sacrificing Quality',
+    href: '/blog/',
+    image: '/images/commercial-Complex.png'
+  },
+  {
+    category: 'STRUCTURAL ENGINEERING',
+    title: 'Coastal Soil & Monsoon Foundations: What Every Builder in Mangalore Must Plan For',
+    href: '/blog/',
+    image: '/images/srilakshmicontructionwork.png'
+  },
+  {
+    category: 'TURNKEY DELIVERY',
+    title: 'Why Single-Source Design-Build Execution Cuts Timelines Across Institutional Campuses',
+    href: '/blog/',
+    image: '/images/ASHOKA-PARADISE.jpg'
+  }
+];
+
+let blogArticles: ArticleCard[] = [...fallbackArticles];
+try {
+  const res = await fetch('https://dashboard.srilakshmiconstruction.com/wp-json/wp/v2/posts?_embed&per_page=3');
+  if (res.ok) {
+    const wpPosts = await res.json();
+    if (Array.isArray(wpPosts) && wpPosts.length > 0) {
+      blogArticles = wpPosts.slice(0, 3).map((post: any, idx: number) => ({
+        category: post._embedded?.['wp:term']?.[0]?.[0]?.name?.toUpperCase() || fallbackArticles[idx]?.category || 'INSIGHTS',
+        title: post.title?.rendered?.replace(/<[^>]*>?/gm, '') || fallbackArticles[idx]?.title || 'Read Article',
+        href: `/blog/${post.slug}/`,
+        image: post._embedded?.['wp:featuredmedia']?.[0]?.source_url || fallbackArticles[idx]?.image || '/images/ASHOKA-PARADISE.jpg'
+      }));
+    }
+  }
+} catch {
+  // Use curated fallback articles when offline / in sandbox
+}
+---
+
+<BaseLayout title={pageTitle} description={pageDescription}>
+  <!-- =========================================================================
+       HERO SECTION (Adapted from Home Hero Cinema Slider + PDF Content)
+       ========================================================================= -->
+  <section class="hero">
+    <div class="hero-slider">
+      {heroSlides.map((slide, index) => (
+        <div class={`hero-slide ${index === 0 ? 'active' : ''}`} data-index={index}>
+          <div class="hero-image-container">
+            <img src={slide.image} alt={`Sri Lakshmi Construction Project ${index + 1}`} class="hero-image" />
+            <div class="hero-overlay"></div>
+          </div>
+
+          <div class="container hero-content">
+            <div class="hero-text">
+              <div class="hero-meta">
+                <h2 class="text-eyebrow hero-eyebrow">
+                  <span class="eyebrow-dot" aria-hidden="true">◆</span>
+                  {slide.eyebrow}
+                </h2>
+              </div>
+
+              <h1 class="text-huge hero-title" set:html={slide.title}></h1>
+
+              <p class="hero-subtitle">{slide.subtitle}</p>
+
+              <div class="hero-actions">
+                <a href="#request-bid" class="btn btn-primary magnetic-btn">
+                  <span>REQUEST A BID</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+                <a href="tel:+919880138027" class="btn hero-btn-ghost magnetic-btn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>CALL +91 9880138027</span>
+                </a>
+              </div>
+
+              <div class="hero-location-pill">
+                <span class="pulse-indicator"></span>
+                <span>{slide.location}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <div class="hero-bottom">
+      <span class="hero-slide-counter">
+        <span class="counter-current" id="hero-counter">01</span>
+        <span class="counter-sep">/</span>
+        <span class="counter-total">04</span>
+      </span>
+
+      <div class="slider-progress">
+        <div class="slider-progress-bar" id="slider-progress"></div>
+      </div>
+
+      <div class="slider-controls">
+        {heroSlides.map((_, index) => (
+          <button class={`slider-dot ${index === 0 ? 'active' : ''}`} data-index={index} aria-label={`Go to slide ${index + 1}`}>
+            <span class="dot-fill"></span>
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <a href="#about-us" class="scroll-indicator" aria-label="Scroll to content">
+      <span class="scroll-text">Scroll</span>
+      <span class="scroll-line">
+        <span class="scroll-dot"></span>
+      </span>
+    </a>
+  </section>
+
+  <!-- =========================================================================
+       STATS STRIP (Adapted from Home Stats.astro Dark Counter Bar)
+       ========================================================================= -->
+  <section class="stats-section section-pad">
+    <div class="container">
+      <div class="stats-grid">
+        {stats.map((stat, idx) => (
+          <>
+            <div class="stat-item reveal" style={`transition-delay: ${idx * 0.15}s;`}>
+              <h3 class="stat-number" data-target={stat.target} data-suffix={stat.suffix}>
+                0{stat.suffix}
+              </h3>
+              <p class="stat-label text-eyebrow">{stat.label}</p>
+            </div>
+            {idx < stats.length - 1 && (
+              <div class="stat-divider reveal-line" style={`transition-delay: ${(idx + 1) * 0.15}s;`}></div>
+            )}
+          </>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       01 / ABOUT US + 7 STRENGTHS (Adapted from IntroStatement.astro)
+       ========================================================================= -->
+  <section class="intro-section section-pad section-light" id="about-us">
+    <div class="container">
+      <div class="about-unified-grid">
+        <div class="about-main-col reveal-left">
+          <div class="intro-label">
+            <span class="text-eyebrow">01 / About Us</span>
+            <span class="intro-accent-line reveal-line"></span>
+          </div>
+
+          <h2 class="intro-text">
+            Sri Lakshmi Construction is a <span class="highlight">leading real estate construction company</span> based in Mangalore, renowned for its commitment to quality, speed and innovation in the property market.
+          </h2>
+
+          <div class="about-paragraphs">
+            <p class="text-lead about-lead">
+              With a diverse portfolio of <strong>residential, commercial, and mixed-use developments</strong>, Sri Lakshmi Construction focuses on creating sustainable and aesthetically pleasing spaces. For each project, we prioritize customer satisfaction that meets the highest standards of design and construction.
+            </p>
+            <p class="text-body about-secondary">
+              We have established ourselves as a trusted name in the industry by leveraging <strong>advanced technologies and a customer-centric approach</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="strengths-panel reveal-right" style="transition-delay: 0.12s;">
+          <div class="strengths-panel-top">
+            <span class="text-eyebrow">Why Clients Choose Us</span>
+          </div>
+          <ul class="strengths-list">
+            {strengths.map((item) => (
+              <li class="strength-item">
+                <span class="strength-check" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="10" fill="var(--c-saffron-soft)" stroke="var(--c-saffron)" stroke-width="1.5"/>
+                    <path d="M8 12.5L10.8 15.2L16.5 9.5" stroke="var(--c-saffron)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      <div class="intro-marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Quality Construction</span>
+          <span class="marquee-dot">◆</span>
+          <span>Speed &amp; Precision</span>
+          <span class="marquee-dot">◆</span>
+          <span>Innovation</span>
+          <span class="marquee-dot">◆</span>
+          <span>Total Satisfaction</span>
+          <span class="marquee-dot">◆</span>
+          <span>Quality Construction</span>
+          <span class="marquee-dot">◆</span>
+          <span>Speed &amp; Precision</span>
+          <span class="marquee-dot">◆</span>
+          <span>Innovation</span>
+          <span class="marquee-dot">◆</span>
+          <span>Total Satisfaction</span>
+          <span class="marquee-dot">◆</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       02 / OUR PARTNERS — PROMINENT DEVELOPERS & 3 PILLARS
+       ========================================================================= -->
+  <section class="partners-section section-pad section-muted">
+    <div class="container">
+      <div class="section-header section-header--split reveal">
+        <div class="section-header__left">
+          <span class="text-eyebrow">02 / Our Partners</span>
+          <h2 class="text-h2 partners-title">Prominent Residential and Commercial Real Estate Developers in Mangalore</h2>
+          <span class="section-header__line"></span>
+        </div>
+        <div class="section-header__right">
+          <div class="commitment-pill">
+            We are committed to transforming urban/rural development and create exceptional long term value.
+          </div>
+        </div>
+      </div>
+
+      <div class="partners-layout">
+        <div class="pillars-column">
+          {partnerPillars.map((pillar, idx) => (
+            <div class="pillar-card reveal" style={`transition-delay: ${idx * 0.1}s;`}>
+              <div class="pillar-num">{pillar.num}</div>
+              <div class="pillar-content">
+                <h3 class="pillar-title">{pillar.title}</h3>
+                <p class="pillar-desc">{pillar.desc}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div class="partners-visual reveal-scale" style="transition-delay: 0.2s;">
+          <div class="partners-image-frame">
+            <img src="/images/commercial-Complex.png" alt="Prominent commercial development in Mangalore" class="partners-img" loading="lazy" />
+            <div class="partners-floating-tag">
+              <span class="tag-dot"></span>
+              <span>Mangalore &amp; Udupi Landmarks</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       03 / TRUSTED BY (Adapted from Home Clients.astro)
+       ========================================================================= -->
+  <section class="clients-section section-pad section-light">
+    <div class="container">
+      <div class="section-header reveal" style="text-align: center;">
+        <span class="text-eyebrow">03 / Trusted By</span>
+        <h2 class="text-h2">Leading Promoters, Builders &amp; Institutions</h2>
+        <span class="section-header__line" style="margin: 1.25rem auto 0;"></span>
+      </div>
+
+      <div class="trusted-grid reveal-scale" style="transition-delay: 0.1s;">
+        {trustedPartners.map((partner) => (
+          <div class="trusted-tile">
+            {partner.logo ? (
+              <div class="trusted-logo-box">
+                <img src={partner.logo} alt={partner.name} class="trusted-logo" loading="lazy" />
+              </div>
+            ) : (
+              <div class="trusted-monogram">
+                <span>{partner.name.split(' ').map(w => w[0]).slice(0, 2).join('')}</span>
+              </div>
+            )}
+            <span class="trusted-name">{partner.name}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       04 / FOUNDER / CHIEF ENGINEER (Adapted from FounderSection.astro)
+       ========================================================================= -->
+  <section class="founder section-pad section-muted">
+    <div class="container">
+      <div class="founder__header reveal">
+        <div class="founder__label">
+          <span class="text-eyebrow">04 / Founder</span>
+          <span class="founder__line reveal-line"></span>
+        </div>
+        <span class="founder__index" aria-hidden="true">04</span>
+      </div>
+
+      <div class="founder__grid">
+        <div class="founder__visual reveal-left">
+          <div class="founder__frame">
+            <div class="founder__image-wrap">
+              <img
+                src="/images/founder-new.png"
+                alt="Suresh A. — Founder / Chief Engineer"
+                class="founder__image"
+                loading="lazy"
+                onerror="this.src='/images/suresh.png'"
+              />
+            </div>
+            <span class="founder__badge">Founder / Chief Engineer</span>
+            <span class="founder__frame-accent" aria-hidden="true"></span>
+          </div>
+          <div class="founder-card-meta">
+            <h3 class="founder-card-name">Suresh A.</h3>
+            <p class="founder-card-title">Founder / Chief Engineer</p>
+            <a href="tel:+919880138027" class="founder-direct-link">
+              <span class="direct-label">DIRECT PHONE</span>
+              <span class="direct-number">+91 9880138027</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="founder__content reveal-right" style="transition-delay: 0.12s;">
+          <h2 class="founder__heading">Founder / Chief Engineer</h2>
+          <p class="founder__bio-lead">
+            Qualified civil engineer carrying on business as <strong>Engineer and Building Contractor for over 33 years in Mangalore</strong>.
+          </p>
+          <p class="founder__bio">
+            Our qualified team, dedicated staff and technical crew have successfully carried out the execution of <strong>20+ major projects</strong> for some of the leading promoters and developers in the District.
+          </p>
+
+          <div class="founder__metrics">
+            <div class="founder__metric">
+              <span class="founder__metric-value">33+</span>
+              <span class="founder__metric-label">Years as engineer and contractor</span>
+            </div>
+            <span class="founder__metric-divider" aria-hidden="true"></span>
+            <div class="founder__metric">
+              <span class="founder__metric-value">20+</span>
+              <span class="founder__metric-label">Major projects executed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       05 / SERVICES — WHAT WE DO (Adapted from Home ServicesPreview.astro)
+       ========================================================================= -->
+  <section class="services-section section-pad section-light">
+    <div class="container">
+      <div class="section-header section-header--split reveal">
+        <div class="section-header__left">
+          <span class="text-eyebrow">05 / Services</span>
+          <h2 class="text-h2">What We Do</h2>
+          <span class="section-header__line"></span>
+        </div>
+        <div class="section-header__right">
+          <p class="section-desc">End-to-end civil engineering, structural fabrication, and turnkey construction solutions across Mangalore &amp; Udupi.</p>
+        </div>
+      </div>
+
+      <div class="services-list" id="services-list">
+        {servicesList.map((service, index) => (
+          <a
+            href={service.href}
+            class="service-row interactive reveal"
+            style={`transition-delay: ${index * 0.07}s;`}
+          >
+            <div class="service-row__inner">
+              <div class="service-number">0{index + 1}</div>
+              <div class="service-title-wrap">
+                <h3 class="service-title text-h3">{service.title}</h3>
+                <p class="service-desc">{service.desc}</p>
+              </div>
+
+              <div class="service-image-inline">
+                <img src={service.image} alt={service.title} loading="lazy" />
+              </div>
+
+              <div class="service-arrow">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12H19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                  <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+          </a>
+        ))}
+      </div>
+
+      <div class="services-footer reveal" style="transition-delay: 0.35s;">
+        <a href="/services/" class="btn btn-outline magnetic-btn">
+          VIEW MORE SERVICES
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       MID-PAGE EDITORIAL CTA BAND (Home Aesthetic with Saffron Radial Glow)
+       ========================================================================= -->
+  <section class="mid-cta-section">
+    <div class="cta-bg-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="mid-cta-inner reveal">
+        <div class="mid-cta-text">
+          <h2 class="mid-cta-heading">Have a building project in mind?</h2>
+          <p class="mid-cta-sub">Tell us what you plan to build and our engineers will take it from there.</p>
+        </div>
+        <div class="mid-cta-action">
+          <a href="#request-bid" class="btn btn-primary magnetic-btn">
+            REQUEST A BID
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       06 / PORTFOLIO — CONSTRUCTION PORTFOLIO (Adapted from ProjectShowcase)
+       ========================================================================= -->
+  <section class="project-showcase section-pad section-muted">
+    <div class="container">
+      <div class="section-header section-header--split reveal">
+        <div class="section-header__left">
+          <span class="text-eyebrow">06 / Portfolio</span>
+          <h2 class="text-h2">Construction<br />Portfolio</h2>
+          <span class="section-header__line"></span>
+        </div>
+        <div class="section-header__right">
+          <p class="section-desc">
+            From campuses and commercial complexes to homes and places of worship, here is a selection of the buildings we have delivered across Mangalore, Udupi and coastal Karnataka, and how we handled each one.
+          </p>
+        </div>
+      </div>
+
+      <div class="portfolio-2col-grid">
+        {portfolioHighlights.map((proj, index) => (
+          <a
+            href={`/projects/#${proj.id}`}
+            class="portfolio-card project-card-hover reveal"
+            data-cursor="EXPLORE →"
+            style={`transition-delay: ${index * 0.1}s;`}
+          >
+            <div class="portfolio-img-wrap">
+              <img src={proj.image} alt={proj.title} loading="lazy" />
+              <span class="portfolio-cat-pill">{proj.category}</span>
+            </div>
+            <div class="portfolio-card-body">
+              <span class="portfolio-location text-eyebrow">{proj.location}</span>
+              <h3 class="portfolio-title text-h3">{proj.title}</h3>
+              <p class="portfolio-scope">{proj.scope}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+
+      <div class="showcase-footer reveal" style="transition-delay: 0.3s;">
+        <a href="/projects/" class="btn btn-outline magnetic-btn">
+          VIEW ALL PORTFOLIO
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       07 / EXPERIENCE — 13+ YEARS OF PROVEN CONSTRUCTION EXPERIENCE
+       ========================================================================= -->
+  <section class="experience-section section-pad section-dark">
+    <div class="experience-bg-grid" aria-hidden="true"></div>
+    <div class="container experience-container">
+      <div class="section-header reveal">
+        <span class="text-eyebrow">07 / Experience</span>
+        <h2 class="text-h2 experience-heading">13+ Years of Proven Construction Experience</h2>
+        <span class="section-header__line"></span>
+        <p class="experience-lead">
+          With <strong>13+ years of hands-on experience</strong>, Sri Lakshmi Construction delivers reliable, high-quality building solutions designed to keep your project on time and within budget.
+        </p>
+      </div>
+
+      <div class="specialize-block reveal">
+        <h3 class="specialize-label">We specialize in</h3>
+        <div class="specialize-3col-grid">
+          {specializations.map((spec) => (
+            <div class="specialize-card">
+              <h4 class="specialize-card-title">{spec.title}</h4>
+              <ul class="specialize-items">
+                {spec.items.map((item) => (
+                  <li>
+                    <span class="saffron-square" aria-hidden="true">▪</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div class="process-recognition-grid">
+        <div class="process-copy-col reveal-left">
+          <h3 class="process-heading">A Simpler Process, Built on High Standards</h3>
+          <p class="process-desc">
+            We keep the construction process as simple and transparent as possible so you can focus on bringing your vision to life without unnecessary complexity. Our work is recognized for:
+          </p>
+          <a href="/projects/" class="btn btn-primary magnetic-btn">
+            CHECK RECENT PROJECTS
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="recognition-badges-grid reveal-right" style="transition-delay: 0.15s;">
+          {recognitionStandards.map((badge) => (
+            <div class="recognition-badge">
+              <span class="recognition-diamond" aria-hidden="true">◆</span>
+              <span>{badge}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       08 / TEAM — DEDICATED MANPOWER
+       ========================================================================= -->
+  <section class="team-section section-pad section-light">
+    <div class="container">
+      <div class="team-layout">
+        <div class="team-visual-col reveal-left">
+          <div class="team-photo-stack">
+            <div class="team-main-photo">
+              <img src="/images/srilakshmicontructionwork.png" alt="Sri Lakshmi Construction engineering and site execution team" loading="lazy" />
+            </div>
+            <div class="team-inset-badge">
+              <span class="team-inset-num">100%</span>
+              <span class="team-inset-text">Dedicated In-House Engineers &amp; Site Supervisors</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-content-col reveal-right" style="transition-delay: 0.12s;">
+          <span class="text-eyebrow">08 / Team</span>
+          <h2 class="text-h2 team-heading">Dedicated Manpower</h2>
+          <span class="section-header__line" style="margin-bottom: 2rem;"></span>
+
+          <p class="team-intro">
+            At Sri Lakshmi Construction, our team combines qualified engineers, experienced supervisors, and skilled field crews to execute every project with accuracy, safety, and accountability across Mangalore, Udupi, and Coastal Karnataka.
+          </p>
+
+          <div class="team-pillars-list">
+            {teamPillars.map((tp) => (
+              <div class="team-pillar-row">
+                <span class="tp-num">{tp.num}</span>
+                <div class="tp-text">
+                  <h3 class="tp-title">{tp.title}</h3>
+                  <p class="tp-desc">{tp.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       09 / BLOG — BLOG ARTICLES
+       ========================================================================= -->
+  <section class="blog-preview-section section-pad section-muted">
+    <div class="container">
+      <div class="section-header section-header--split reveal">
+        <div class="section-header__left">
+          <span class="text-eyebrow">09 / Blog</span>
+          <h2 class="text-h2">Blog Articles</h2>
+          <span class="section-header__line"></span>
+        </div>
+        <div class="section-header__right">
+          <a href="/blog/" class="btn btn-outline magnetic-btn">
+            ALL ARTICLES
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="blog-3col-grid">
+        {blogArticles.map((article, idx) => (
+          <a href={article.href} class="article-card reveal" style={`transition-delay: ${idx * 0.1}s;`}>
+            <div class="article-img-wrap">
+              <img src={article.image} alt={article.title} loading="lazy" />
+            </div>
+            <div class="article-body">
+              <span class="article-cat">{article.category}</span>
+              <h3 class="article-title">{article.title}</h3>
+              <span class="article-read-more">
+                READ ARTICLE
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       CLOSING REQUEST A BID SECTION (Adapted from Home FinalCTA + Form)
+       ========================================================================= -->
+  <section class="cta-section section-pad" id="request-bid">
+    <div class="cta-bg" aria-hidden="true">
+      <div class="cta-gradient"></div>
+      <div class="cta-grid"></div>
+    </div>
+
+    <div class="container cta-container">
+      <div class="closing-split-grid">
+        <!-- Left Copy + Direct Phone + Sector Chips -->
+        <div class="closing-left reveal-left">
+          <span class="text-eyebrow cta-eyebrow">Ready to Begin?</span>
+          <h2 class="cta-title">
+            Let’s build something <span class="cta-accent-inline">amazing together!</span>
+          </h2>
+          <p class="closing-subtext">
+            Send us your project and our engineers will get back to you.
+          </p>
+
+          <div class="direct-call-block">
+            <span class="direct-call-label">CALL OUR EXPERTS DIRECT</span>
+            <a href="tel:+919880138027" class="direct-call-number">+91 9880138027</a>
+          </div>
+
+          <div class="trade-chips">
+            {tradeChips.map((chip) => (
+              <a href={chip.href} class="trade-chip">{chip.label}</a>
+            ))}
+          </div>
+        </div>
+
+        <!-- Right Request a Bid Form Card -->
+        <div class="closing-right reveal-right" style="transition-delay: 0.15s;">
+          <div class="bid-form-card">
+            <div class="bid-form-header">
+              <h3 class="bid-form-title">Request a Bid</h3>
+              <p class="bid-form-sub">Share a few details about your project.</p>
+            </div>
+
+            <form class="bid-form" action="https://formsubmit.co/enquires.wrnxt@gmail.com" method="POST">
+              <input type="hidden" name="_subject" value="New Bid Request (Home2) - Sri Lakshmi Construction" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="page_source" value="Home2 Page - Request a Bid Form" />
+
+              <div class="form-row-split">
+                <div class="form-field">
+                  <label for="bid-name">FULL NAME</label>
+                  <input type="text" id="bid-name" name="name" required placeholder="Your full name" />
+                </div>
+                <div class="form-field">
+                  <label for="bid-phone">PHONE NUMBER</label>
+                  <input type="tel" id="bid-phone" name="phone" required placeholder="+91 Phone number" />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="bid-email">EMAIL</label>
+                <input type="email" id="bid-email" name="email" required placeholder="you@company.com" />
+              </div>
+
+              <div class="form-field">
+                <label for="bid-type">BUILDING TYPE</label>
+                <div class="select-wrapper">
+                  <select id="bid-type" name="building_type" required>
+                    <option value="" disabled selected>Select building type</option>
+                    <option value="Commercial">Commercial</option>
+                    <option value="Industrial">Industrial</option>
+                    <option value="Institutional">Institutional</option>
+                    <option value="Villa">Villa</option>
+                    <option value="Remodelling">Remodelling</option>
+                    <option value="Steel Structural">Steel Structural</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="bid-message">TELL US ABOUT YOUR PROJECT</label>
+                <textarea id="bid-message" name="message" rows="3" placeholder="Briefly describe your project scope, location, and timeline..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary magnetic-btn bid-submit-btn">
+                SUBMIT ENQUIRY
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <p class="bid-form-footer">
+                Prefer to talk? Call <a href="tel:+919880138027">+91 9880138027</a>
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  /* ==========================================================================
+     HERO (Adapted from src/components/home/Hero.astro)
+     ========================================================================== */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    padding-top: var(--header-height);
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .hero-slider {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+
+  .hero-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    z-index: 1;
+    transition: opacity 1.2s var(--ease-in-out);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+  }
+
+  .hero-slide.active {
+    opacity: 1;
+    z-index: 2;
+    pointer-events: auto;
+  }
+
+  .hero-image-container {
+    position: absolute;
+    top: 4%;
+    left: 3%;
+    width: 94%;
+    height: 92%;
+    border-radius: var(--radius-2xl);
+    overflow: hidden;
+    z-index: -1;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.12);
+    transition: transform 12s var(--ease-out-expo);
+    will-change: transform;
+  }
+
+  .hero-slide.active .hero-image {
+    transform: scale(1);
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.55) 60%, rgba(0, 0, 0, 0.8) 100%),
+      linear-gradient(to right, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.35) 60%, rgba(0, 0, 0, 0.2) 100%);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: var(--space-xl) 5%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    transform: translateY(30px);
+    opacity: 0;
+    transition: all 1.2s var(--ease-out-expo) 0.3s;
+  }
+
+  .hero-slide.active .hero-content {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  .hero-text {
+    max-width: 980px;
+    width: 100%;
+    color: var(--c-media-text);
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .hero-meta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-eyebrow {
+    color: var(--c-accent);
+    font-size: 0.85rem;
+    letter-spacing: 0.16em;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+  }
+
+  .eyebrow-dot {
+    font-size: 0.7rem;
+  }
+
+  .hero-title {
+    margin-bottom: 1.5rem;
+    line-height: 1.12;
+    font-size: clamp(2.5rem, 6.2vw, 4.75rem);
+    font-weight: 400;
+    color: var(--c-media-text);
+  }
+
+  .hero-subtitle {
+    max-width: 640px;
+    margin: 0 auto 2.5rem;
+    font-size: clamp(1rem, 1.8vw, 1.2rem);
+    line-height: 1.65;
+    color: rgba(255, 255, 255, 0.82);
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero-actions .btn {
+    padding: 1.05rem 2.15rem;
+    font-size: 0.875rem;
+    letter-spacing: 0.05em;
+  }
+
+  .hero-btn-ghost {
+    border: 1px solid rgba(255, 255, 255, 0.38);
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+  }
+
+  .hero-btn-ghost:hover {
+    background: rgba(255, 255, 255, 0.18);
+    border-color: #ffffff;
+    transform: translateY(-2px);
+  }
+
+  .hero-location-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.45rem 1.1rem;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    font-family: var(--font-heading);
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    color: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(8px);
+  }
+
+  .pulse-indicator {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--c-accent);
+    animation: pulse-dot 2s infinite;
+  }
+
+  .hero-bottom {
+    position: absolute;
+    bottom: 4%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(90%, 600px);
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.15rem;
+  }
+
+  .hero-slide-counter {
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    color: var(--c-media-text-faint);
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  .counter-current {
+    color: var(--c-accent);
+    font-weight: 600;
+  }
+
+  .slider-progress {
+    width: 100%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .slider-progress-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0%;
+    background: var(--c-accent);
+    transition: width 0.1s linear;
+  }
+
+  .slider-controls {
+    display: flex;
+    gap: 0.75rem;
+  }
+
+  .slider-dot {
+    width: 32px;
+    height: 3px;
+    border-radius: 2px;
+    background-color: rgba(255, 255, 255, 0.25);
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .dot-fill {
+    position: absolute;
+    inset: 0;
+    background: var(--c-accent);
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+
+  .slider-dot.active .dot-fill {
+    animation: dotProgress 5s linear forwards;
+  }
+
+  @keyframes dotProgress {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+
+  .scroll-indicator {
+    position: absolute;
+    bottom: 4%;
+    right: 5%;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    color: rgba(255, 255, 255, 0.65);
+  }
+
+  .scroll-text {
+    font-family: var(--font-heading);
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    writing-mode: vertical-rl;
+  }
+
+  .scroll-line {
+    width: 1px;
+    height: 48px;
+    background: rgba(255, 255, 255, 0.3);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .scroll-dot {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 3px;
+    height: 8px;
+    background: var(--c-accent);
+    border-radius: 2px;
+    transform: translateX(-50%);
+    animation: scrollBounce 2s var(--ease-in-out) infinite;
+  }
+
+  @keyframes scrollBounce {
+    0%, 100% { top: 0; opacity: 1; }
+    50% { top: 70%; opacity: 0.3; }
+  }
+
+  /* ==========================================================================
+     STATS STRIP
+     ========================================================================== */
+  .stats-section {
+    background-color: var(--c-inverse-bg);
+    color: var(--c-inverse-text);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .stats-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--c-saffron-glow), transparent);
+  }
+
+  .stats-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  @media (min-width: 768px) {
+    .stats-grid {
+      flex-direction: row;
+      justify-content: space-around;
+      gap: 2rem;
+    }
+  }
+
+  .stat-item {
+    text-align: center;
+  }
+
+  .stat-number {
+    font-size: clamp(3rem, 5.5vw, 5.25rem);
+    font-weight: 300;
+    color: var(--c-inverse-text);
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .stat-label {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 0.75rem;
+  }
+
+  .stat-divider {
+    display: none;
+  }
+
+  @media (min-width: 768px) {
+    .stat-divider {
+      display: block;
+      width: 1px;
+      height: 80px;
+      background-color: rgba(255, 255, 255, 0.12);
+    }
+  }
+
+  /* ==========================================================================
+     01 / ABOUT US + 7 STRENGTHS
+     ========================================================================== */
+  .intro-section {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about-unified-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.5rem;
+    margin-bottom: 4.5rem;
+    align-items: start;
+  }
+
+  @media (min-width: 768px) {
+    .about-unified-grid {
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+      gap: 3rem;
+      align-items: start;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .about-unified-grid {
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+      gap: 4.5rem;
+      align-items: center;
+    }
+  }
+
+  .about-main-col,
+  .strengths-panel {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .intro-label {
+    margin-bottom: 1.25rem;
+  }
+
+  .intro-accent-line {
+    display: block;
+    width: 60px;
+    height: 2px;
+    background-color: var(--c-saffron);
+    margin-top: 0.9rem;
+  }
+
+  .intro-text {
+    font-family: var(--font-heading);
+    font-size: clamp(1.6rem, 2.7vw, 2.45rem);
+    font-weight: 400;
+    line-height: 1.24;
+    color: var(--c-text);
+    letter-spacing: -0.025em;
+    margin-bottom: 1.75rem;
+  }
+
+  .highlight {
+    color: var(--c-saffron);
+    font-style: italic;
+  }
+
+  .about-lead {
+    font-size: clamp(1.1rem, 1.8vw, 1.35rem);
+    margin-bottom: 1.25rem;
+    color: var(--c-text);
+  }
+
+  .about-lead strong,
+  .about-secondary strong {
+    color: var(--c-text);
+    font-weight: 600;
+  }
+
+  .about-secondary {
+    font-size: 1.05rem;
+    line-height: 1.75;
+  }
+
+  .strengths-panel {
+    background-color: var(--c-surface-2);
+    border: 1px solid var(--c-border);
+    border-top: 3px solid var(--c-saffron);
+    border-radius: var(--radius-lg);
+    padding: 2rem 2.25rem;
+  }
+
+  .strengths-panel-top {
+    margin-bottom: 1.25rem;
+  }
+
+  .strengths-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .strength-item {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    padding: 0.85rem 0;
+    border-top: 1px solid var(--c-border);
+    font-family: var(--font-heading);
+    font-size: 0.98rem;
+    font-weight: 500;
+    color: var(--c-text);
+  }
+
+  .strength-check {
+    display: inline-flex;
+    flex-shrink: 0;
+  }
+
+  .intro-marquee {
+    border-top: 1px solid var(--c-border);
+    padding-top: 2rem;
+    overflow: hidden;
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  }
+
+  .marquee-track {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    white-space: nowrap;
+    animation: marquee 30s linear infinite;
+    width: max-content;
+  }
+
+  .marquee-track span {
+    font-family: var(--font-heading);
+    font-size: clamp(1.2rem, 2.2vw, 1.85rem);
+    font-weight: 300;
+    color: var(--c-text);
+    opacity: 0.25;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+
+  .marquee-dot {
+    color: var(--c-accent) !important;
+    opacity: 1 !important;
+    font-size: 0.5rem !important;
+  }
+
+  /* ==========================================================================
+     02 / OUR PARTNERS
+     ========================================================================== */
+  .partners-title {
+    margin-top: 0.75rem;
+    max-width: 680px;
+  }
+
+  .commitment-pill {
+    padding: 1.25rem 1.5rem;
+    border-radius: var(--radius-md);
+    background-color: var(--c-inverse-bg);
+    color: var(--c-inverse-text);
+    border-left: 3px solid var(--c-saffron);
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .partners-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  @media (min-width: 1024px) {
+    .partners-layout {
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 4.5rem;
+    }
+  }
+
+  .pillars-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .pillar-card {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    gap: 1.25rem;
+    padding: 1.75rem;
+    border-radius: var(--radius-md);
+    background-color: var(--c-surface);
+    border: 1px solid var(--c-border);
+    transition: transform 0.4s var(--ease-out-expo), border-color 0.3s ease, box-shadow 0.4s ease;
+  }
+
+  .pillar-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--c-saffron);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
+  }
+
+  .pillar-num {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--c-saffron);
+  }
+
+  .pillar-title {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--c-text);
+    margin-bottom: 0.5rem;
+  }
+
+  .pillar-desc {
+    color: var(--c-text-secondary);
+    line-height: 1.6;
+    font-size: 0.95rem;
+  }
+
+  .partners-image-frame {
+    position: relative;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    aspect-ratio: 4 / 4.4;
+    border: 1px solid var(--c-border);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.14);
+  }
+
+  .partners-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s var(--ease-out-expo);
+  }
+
+  .partners-image-frame:hover .partners-img {
+    transform: scale(1.04);
+  }
+
+  .partners-floating-tag {
+    position: absolute;
+    bottom: 1.5rem;
+    left: 1.5rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.65rem 1.2rem;
+    border-radius: var(--radius-xl);
+    background: rgba(10, 10, 10, 0.78);
+    backdrop-filter: blur(10px);
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .tag-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--c-saffron);
+  }
+
+  /* ==========================================================================
+     03 / TRUSTED BY
+     ========================================================================== */
+  .clients-section .text-h2 {
+    margin-top: 0.75rem;
+  }
+
+  .trusted-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .trusted-grid {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+    }
+  }
+
+  .trusted-tile {
+    background: var(--c-surface-2);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-md);
+    padding: 1.5rem 1.25rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.85rem;
+    text-align: center;
+    min-height: 130px;
+    transition: transform 0.35s var(--ease-out-expo), border-color 0.3s ease;
+  }
+
+  .trusted-tile:hover {
+    transform: translateY(-4px);
+    border-color: var(--c-saffron);
+  }
+
+  .trusted-logo-box {
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .trusted-logo {
+    max-height: 50px;
+    max-width: 150px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+    filter: grayscale(35%);
+    transition: filter 0.3s ease;
+  }
+
+  :global([data-theme="dark"]) .trusted-logo {
+    mix-blend-mode: normal;
+    background: #ffffff;
+    padding: 0.35rem 0.6rem;
+    border-radius: 6px;
+    filter: none;
+  }
+
+  .trusted-tile:hover .trusted-logo {
+    filter: grayscale(0%);
+  }
+
+  .trusted-monogram {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--c-saffron-soft);
+    border: 1px solid var(--c-saffron);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    color: var(--c-saffron);
+    font-size: 1rem;
+  }
+
+  .trusted-name {
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--c-text);
+  }
+
+  /* ==========================================================================
+     04 / FOUNDER (Adapted from FounderSection.astro)
+     ========================================================================== */
+  .founder {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .founder::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    left: -10%;
+    width: 50%;
+    height: 80%;
+    background: radial-gradient(ellipse, var(--c-saffron-soft) 0%, transparent 70%);
+    pointer-events: none;
+    opacity: 0.6;
+  }
+
+  .founder__header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 3rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  .founder__line {
+    display: block;
+    width: 48px;
+    height: 2px;
+    background-color: var(--c-saffron);
+    margin-top: 1.25rem;
+  }
+
+  .founder__index {
+    font-family: var(--font-heading);
+    font-size: clamp(4rem, 9vw, 6.5rem);
+    font-weight: 600;
+    line-height: 0.85;
+    color: var(--c-saffron);
+    opacity: 0.08;
+    user-select: none;
+  }
+
+  .founder__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  @media (min-width: 768px) {
+    .founder__grid {
+      grid-template-columns: minmax(0, 310px) 1fr;
+      gap: 4.5rem;
+    }
+  }
+
+  .founder__visual {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .founder__frame {
+    position: relative;
+    width: min(100%, 300px);
+  }
+
+  .founder__image-wrap {
+    position: relative;
+    aspect-ratio: 4 / 5;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--c-border);
+    background: var(--c-surface-2);
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.12);
+  }
+
+  .founder__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  .founder__badge {
+    position: absolute;
+    bottom: 1rem;
+    left: -0.75rem;
+    padding: 0.5rem 0.9rem;
+    font-family: var(--font-heading);
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--c-on-saffron);
+    background: var(--c-saffron);
+    border-radius: var(--radius-sm);
+    box-shadow: 0 8px 24px var(--c-saffron-glow);
+    z-index: 2;
+  }
+
+  .founder__frame-accent {
+    position: absolute;
+    top: 1.25rem;
+    right: -1rem;
+    width: 70%;
+    height: 70%;
+    border: 1px solid var(--c-saffron);
+    border-radius: var(--radius-lg);
+    opacity: 0.35;
+    z-index: -1;
+  }
+
+  .founder-card-name {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--c-text);
+  }
+
+  .founder-card-title {
+    font-size: 0.85rem;
+    color: var(--c-text-muted);
+    margin-bottom: 0.75rem;
+  }
+
+  .founder-direct-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.55rem 1rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--c-border);
+    background: var(--c-surface);
+    transition: border-color 0.3s ease;
+  }
+
+  .founder-direct-link:hover {
+    border-color: var(--c-saffron);
+  }
+
+  .direct-label {
+    font-family: var(--font-heading);
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: var(--c-saffron);
+  }
+
+  .direct-number {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--c-text);
+  }
+
+  .founder__heading {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    color: var(--c-text);
+  }
+
+  .founder__bio-lead {
+    font-family: var(--font-heading);
+    font-size: clamp(1.15rem, 2vw, 1.45rem);
+    line-height: 1.55;
+    color: var(--c-text);
+    margin-bottom: 1.25rem;
+  }
+
+  .founder__bio {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: var(--c-text-secondary);
+    margin-bottom: 2.5rem;
+    max-width: 58ch;
+  }
+
+  .founder__metrics {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--c-border);
+  }
+
+  .founder__metric-value {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 3.5vw, 2.75rem);
+    font-weight: 500;
+    color: var(--c-saffron);
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+
+  .founder__metric-label {
+    font-family: var(--font-heading);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--c-text-muted);
+  }
+
+  .founder__metric-divider {
+    width: 1px;
+    height: 44px;
+    background: var(--c-border);
+  }
+
+  /* ==========================================================================
+     05 / SERVICES — WHAT WE DO (Adapted from ServicesPreview.astro)
+     ========================================================================== */
+  .services-list {
+    border-top: 1px solid var(--c-border);
+    position: relative;
+  }
+
+  .service-row {
+    display: block;
+    border-bottom: 1px solid var(--c-border);
+    position: relative;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .service-row:hover {
+    z-index: 20;
+  }
+
+  .service-row__inner {
+    display: grid;
+    grid-template-columns: 48px 1fr auto;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.5rem 1rem;
+    position: relative;
+    transition: background-color 0.35s var(--ease-out-expo);
+  }
+
+  .service-row:hover .service-row__inner {
+    background-color: var(--c-surface-2);
+  }
+
+  .service-number {
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    color: var(--c-text-muted);
+    transition: color 0.3s ease;
+  }
+
+  .service-row:hover .service-number {
+    color: var(--c-accent);
+  }
+
+  .service-title {
+    margin: 0;
+    font-size: clamp(1.15rem, 2.4vw, 1.65rem);
+    font-weight: 500;
+    display: inline;
+    background-image: linear-gradient(var(--c-saffron), var(--c-saffron));
+    background-size: 0% 2px;
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    transition: background-size 0.4s var(--ease-out-expo);
+  }
+
+  .service-row:hover .service-title {
+    background-size: 100% 2px;
+  }
+
+  .service-desc {
+    margin-top: 0.35rem;
+    font-size: 0.88rem;
+    color: var(--c-text-muted);
+    max-width: 580px;
+  }
+
+  .service-arrow {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid var(--c-border);
+    transition: all 0.4s var(--ease-out-expo);
+    background: var(--c-surface);
+    flex-shrink: 0;
+  }
+
+  .service-row:hover .service-arrow {
+    background-color: var(--c-saffron);
+    color: var(--c-on-saffron);
+    border-color: var(--c-saffron);
+    transform: rotate(-45deg);
+  }
+
+  .service-image-inline {
+    display: none;
+  }
+
+  @media (min-width: 1024px) {
+    .service-image-inline {
+      display: block;
+      position: absolute;
+      right: 120px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 240px;
+      height: 155px;
+      opacity: 0;
+      visibility: hidden;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      pointer-events: none;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+      transition: opacity 0.4s var(--ease-out-expo), visibility 0.4s, transform 0.4s var(--ease-out-expo);
+      z-index: 15;
+    }
+
+    .service-row:hover .service-image-inline {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(-50%) scale(1.02);
+    }
+
+    .service-image-inline img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .services-footer {
+    margin-top: 3rem;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  /* ==========================================================================
+     MID-PAGE EDITORIAL CTA BAND
+     ========================================================================== */
+  .mid-cta-section {
+    background-color: var(--c-inverse-bg);
+    color: var(--c-inverse-text);
+    padding: 4.5rem 0;
+    position: relative;
+    overflow: hidden;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .cta-bg-glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 80% 50%, var(--c-saffron-soft), transparent 60%);
+    pointer-events: none;
+  }
+
+  .mid-cta-inner {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .mid-cta-heading {
+    font-family: var(--font-heading);
+    font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+    font-weight: 400;
+    color: #ffffff;
+    margin-bottom: 0.45rem;
+  }
+
+  .mid-cta-sub {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 1.05rem;
+  }
+
+  /* ==========================================================================
+     06 / CONSTRUCTION PORTFOLIO
+     ========================================================================== */
+  .portfolio-2col-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  @media (min-width: 768px) {
+    .portfolio-2col-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  .portfolio-card {
+    display: block;
+    background-color: var(--c-surface);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--c-border);
+    transition: transform 0.6s var(--ease-out-expo), box-shadow 0.6s var(--ease-out-expo);
+  }
+
+  .portfolio-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12);
+  }
+
+  .portfolio-img-wrap {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+  }
+
+  .portfolio-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s var(--ease-out-expo);
+  }
+
+  .portfolio-card:hover .portfolio-img-wrap img {
+    transform: scale(1.06);
+  }
+
+  .portfolio-cat-pill {
+    position: absolute;
+    top: 1.25rem;
+    left: 1.25rem;
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    background: var(--c-saffron);
+    color: var(--c-on-saffron);
+    font-family: var(--font-heading);
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+  }
+
+  .portfolio-card-body {
+    padding: 1.75rem 2rem;
+  }
+
+  .portfolio-location {
+    display: block;
+    font-size: 0.72rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .portfolio-title {
+    color: var(--c-text);
+    margin-bottom: 0.6rem;
+  }
+
+  .portfolio-scope {
+    color: var(--c-text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .showcase-footer {
+    margin-top: 3.5rem;
+    text-align: center;
+  }
+
+  /* ==========================================================================
+     07 / EXPERIENCE (Dark Section)
+     ========================================================================== */
+  .experience-section {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .experience-bg-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse at center, black 25%, transparent 75%);
+    pointer-events: none;
+  }
+
+  .experience-container {
+    position: relative;
+    z-index: 1;
+  }
+
+  .experience-heading {
+    color: var(--c-inverse-text);
+    margin-top: 0.75rem;
+  }
+
+  .experience-lead {
+    margin-top: 1.5rem;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.78);
+    max-width: 760px;
+  }
+
+  .experience-lead strong {
+    color: var(--c-accent);
+    font-weight: 500;
+  }
+
+  .specialize-block {
+    margin-bottom: 4rem;
+  }
+
+  .specialize-label {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    color: var(--c-inverse-text);
+    margin-bottom: 1.5rem;
+  }
+
+  .specialize-3col-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  @media (min-width: 768px) {
+    .specialize-3col-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .specialize-card {
+    background: var(--c-inverse-surface);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 3px solid var(--c-saffron);
+    border-radius: var(--radius-md);
+    padding: 2rem;
+  }
+
+  .specialize-card-title {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    color: var(--c-inverse-text);
+    margin-bottom: 1.25rem;
+  }
+
+  .specialize-items {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .specialize-items li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.95rem;
+  }
+
+  .saffron-square {
+    color: var(--c-saffron);
+    font-size: 0.9rem;
+  }
+
+  .process-recognition-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    padding-top: 3.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    align-items: center;
+  }
+
+  @media (min-width: 1024px) {
+    .process-recognition-grid {
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 4.5rem;
+    }
+  }
+
+  .process-heading {
+    font-family: var(--font-heading);
+    font-size: clamp(1.5rem, 2.8vw, 2.25rem);
+    color: var(--c-inverse-text);
+    margin-bottom: 1rem;
+  }
+
+  .process-desc {
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    max-width: 560px;
+  }
+
+  .recognition-badges-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .recognition-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.25rem 1.35rem;
+    border-radius: var(--radius-md);
+    background: var(--c-inverse-surface);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--c-inverse-text);
+    font-family: var(--font-heading);
+    font-size: 0.92rem;
+    font-weight: 500;
+  }
+
+  .recognition-diamond {
+    color: var(--c-saffron);
+    font-size: 0.75rem;
+  }
+
+  /* ==========================================================================
+     08 / TEAM — DEDICATED MANPOWER
+     ========================================================================== */
+  .team-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+    align-items: center;
+  }
+
+  @media (min-width: 1024px) {
+    .team-layout {
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 5rem;
+    }
+  }
+
+  .team-photo-stack {
+    position: relative;
+  }
+
+  .team-main-photo {
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    aspect-ratio: 4 / 4.5;
+    border: 1px solid var(--c-border);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12);
+  }
+
+  .team-main-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .team-inset-badge {
+    position: relative;
+    margin: -2.5rem 1.5rem 0;
+    padding: 1.25rem 1.5rem;
+    border-radius: var(--radius-md);
+    background: var(--c-inverse-bg);
+    color: var(--c-inverse-text);
+    border-left: 4px solid var(--c-saffron);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+  }
+
+  .team-inset-num {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: var(--c-saffron);
+  }
+
+  .team-inset-text {
+    font-family: var(--font-heading);
+    font-size: 0.88rem;
+    line-height: 1.4;
+  }
+
+  .team-heading {
+    margin-top: 0.75rem;
+  }
+
+  .team-intro {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--c-text-secondary);
+    margin-bottom: 2.5rem;
+  }
+
+  .team-pillars-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .team-pillar-row {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 1rem;
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--c-border);
+  }
+
+  .tp-num {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    color: var(--c-saffron);
+    font-size: 1.05rem;
+  }
+
+  .tp-title {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    color: var(--c-text);
+    margin-bottom: 0.35rem;
+  }
+
+  .tp-desc {
+    color: var(--c-text-secondary);
+    font-size: 0.94rem;
+    line-height: 1.6;
+  }
+
+  /* ==========================================================================
+     09 / BLOG ARTICLES
+     ========================================================================== */
+  .blog-3col-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  @media (min-width: 768px) {
+    .blog-3col-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .article-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--c-surface);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: transform 0.5s var(--ease-out-expo), box-shadow 0.5s ease;
+  }
+
+  .article-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.08);
+  }
+
+  .article-img-wrap {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border-bottom: 3px solid var(--c-saffron);
+  }
+
+  .article-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s var(--ease-out-expo);
+  }
+
+  .article-card:hover .article-img-wrap img {
+    transform: scale(1.05);
+  }
+
+  .article-body {
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .article-cat {
+    font-family: var(--font-heading);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: var(--c-saffron);
+    margin-bottom: 0.65rem;
+  }
+
+  .article-title {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--c-text);
+    margin-bottom: 1.5rem;
+    flex: 1;
+  }
+
+  .article-read-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--c-text);
+    border-bottom: 1px solid var(--c-saffron);
+    padding-bottom: 0.25rem;
+    width: fit-content;
+  }
+
+  /* ==========================================================================
+     CLOSING REQUEST A BID SECTION (Adapted from FinalCTA.astro)
+     ========================================================================== */
+  .cta-section {
+    background-color: var(--c-inverse-bg);
+    color: var(--c-inverse-text);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .cta-gradient {
+    position: absolute;
+    top: 50%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    width: 75%;
+    height: 85%;
+    background: radial-gradient(ellipse, var(--c-saffron-soft) 0%, transparent 65%);
+  }
+
+  .cta-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%);
+  }
+
+  .cta-container {
+    position: relative;
+    z-index: 1;
+  }
+
+  .closing-split-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+    align-items: start;
+  }
+
+  @media (min-width: 1024px) {
+    .closing-split-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+    }
+  }
+
+  .cta-eyebrow {
+    color: var(--c-accent);
+    display: block;
+    margin-bottom: 1.25rem;
+  }
+
+  .cta-title {
+    font-family: var(--font-heading);
+    font-size: clamp(2.25rem, 4.5vw, 3.75rem);
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--c-inverse-text);
+    margin-bottom: 1.5rem;
+  }
+
+  .cta-accent-inline {
+    color: var(--c-accent);
+    font-style: italic;
+    font-weight: 300;
+  }
+
+  .closing-subtext {
+    font-size: 1.1rem;
+    line-height: 1.65;
+    color: rgba(255, 255, 255, 0.72);
+    margin-bottom: 2.5rem;
+    max-width: 480px;
+  }
+
+  .direct-call-block {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .direct-call-label {
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: var(--c-accent);
+  }
+
+  .direct-call-number {
+    font-family: var(--font-heading);
+    font-size: clamp(1.85rem, 3.5vw, 2.5rem);
+    font-weight: 500;
+    color: #ffffff;
+    transition: color 0.3s ease;
+  }
+
+  .direct-call-number:hover {
+    color: var(--c-accent);
+  }
+
+  .trade-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+  }
+
+  .trade-chip {
+    padding: 0.55rem 1.15rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: rgba(255, 255, 255, 0.85);
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+
+  .trade-chip:hover {
+    background: var(--c-saffron);
+    color: var(--c-on-saffron);
+    border-color: var(--c-saffron);
+  }
+
+  .bid-form-card {
+    background: var(--c-surface);
+    color: var(--c-text);
+    border-radius: var(--radius-xl);
+    padding: 2.5rem;
+    border-top: 4px solid var(--c-saffron);
+    box-shadow: 0 28px 64px rgba(0, 0, 0, 0.4);
+  }
+
+  .bid-form-header {
+    margin-bottom: 1.75rem;
+  }
+
+  .bid-form-title {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--c-text);
+    margin-bottom: 0.35rem;
+  }
+
+  .bid-form-sub {
+    color: var(--c-text-muted);
+    font-size: 0.95rem;
+  }
+
+  .bid-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+  }
+
+  .form-row-split {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  @media (min-width: 600px) {
+    .form-row-split {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .form-field label {
+    font-family: var(--font-heading);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--c-text-secondary);
+  }
+
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--c-border);
+    background: var(--c-surface-2);
+    color: var(--c-text);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    transition: border-color 0.25s ease;
+  }
+
+  .form-field input:focus,
+  .form-field select:focus,
+  .form-field textarea:focus {
+    outline: none;
+    border-color: var(--c-saffron);
+  }
+
+  .select-wrapper {
+    position: relative;
+  }
+
+  .select-wrapper::after {
+    content: '▼';
+    font-size: 0.65rem;
+    color: var(--c-text-muted);
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+  }
+
+  .select-wrapper select {
+    appearance: none;
+    cursor: pointer;
+  }
+
+  .bid-submit-btn {
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .bid-form-footer {
+    text-align: center;
+    font-size: 0.88rem;
+    color: var(--c-text-muted);
+    margin-top: 0.35rem;
+  }
+
+  .bid-form-footer a {
+    color: var(--c-text);
+    font-weight: 600;
+    text-decoration: underline;
+  }
+
+  @media (max-width: 768px) {
+    .hero-image-container {
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 0;
+    }
+
+    .scroll-indicator {
+      display: none;
+    }
+
+    .recognition-badges-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .bid-form-card {
+      padding: 1.75rem 1.35rem;
+    }
+  }
+</style>
+
+<style is:global>
+  .hero-title .text-accent {
+    color: var(--c-accent);
+    font-style: italic;
+    font-weight: 300;
+  }
+</style>
+
+<script is:inline>
+  document.addEventListener('DOMContentLoaded', () => {
+    // 1. Hero Slider
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.hero-slide');
+    const dots = document.querySelectorAll('.slider-dot');
+    const progressBar = document.getElementById('slider-progress');
+    const counterCurrent = document.getElementById('hero-counter');
+    const totalSlides = slides.length;
+    const SLIDE_DURATION = 5000;
+
+    if (totalSlides > 1) {
+      const pad = (n) => String(n).padStart(2, '0');
+
+      const resetDotAnimations = () => {
+        dots.forEach((dot) => {
+          const fill = dot.querySelector('.dot-fill');
+          if (fill) {
+            fill.style.animation = 'none';
+            void fill.offsetWidth;
+            fill.style.animation = '';
+          }
+        });
+      };
+
+      const goToSlide = (index) => {
+        slides.forEach((slide) => slide.classList.remove('active'));
+        dots.forEach((dot) => dot.classList.remove('active'));
+
+        slides[index].classList.add('active');
+        dots[index].classList.add('active');
+        currentSlide = index;
+
+        if (counterCurrent) counterCurrent.textContent = pad(index + 1);
+        resetDotAnimations();
+        if (progressBar) progressBar.style.width = '0%';
+      };
+
+      let slideInterval;
+      let progressInterval;
+
+      const startProgress = () => {
+        if (!progressBar) return;
+        let elapsed = 0;
+        clearInterval(progressInterval);
+        progressBar.style.width = '0%';
+        progressInterval = setInterval(() => {
+          elapsed += 50;
+          progressBar.style.width = `${(elapsed / SLIDE_DURATION) * 100}%`;
+          if (elapsed >= SLIDE_DURATION) clearInterval(progressInterval);
+        }, 50);
+      };
+
+      const scheduleNext = () => {
+        clearInterval(slideInterval);
+        slideInterval = setInterval(() => {
+          goToSlide((currentSlide + 1) % totalSlides);
+          startProgress();
+        }, SLIDE_DURATION);
+      };
+
+      startProgress();
+      scheduleNext();
+
+      dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+          clearInterval(slideInterval);
+          clearInterval(progressInterval);
+          goToSlide(index);
+          startProgress();
+          scheduleNext();
+        });
+      });
+    }
+
+    // 2. Animated Stats Counter
+    const animateCounter = (el) => {
+      const target = parseInt(el.dataset.target || '0', 10);
+      const suffix = el.dataset.suffix || '';
+      const duration = 1800;
+      const start = performance.now();
+
+      const step = (now) => {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 4);
+        const current = Math.floor(eased * target);
+        el.textContent = `${current.toLocaleString('en-IN')}${suffix}`;
+
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        } else {
+          el.textContent = `${target.toLocaleString('en-IN')}${suffix}`;
+        }
+      };
+
+      requestAnimationFrame(step);
+    };
+
+    const statsObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          if (!el.dataset.animated) {
+            el.dataset.animated = 'true';
+            animateCounter(el);
+          }
+        }
+      });
+    }, { threshold: 0.4 });
+
+    document.querySelectorAll('.stat-number[data-target]').forEach((el) => {
+      statsObserver.observe(el);
+    });
+  });
+</script>
